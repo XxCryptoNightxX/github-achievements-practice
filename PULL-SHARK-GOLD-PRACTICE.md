@@ -78,3 +78,4 @@ Automated practice pull requests.
 - Practice pull request 75
 - Practice pull request 76
 - Practice pull request 77
+- Practice pull request 78
