@@ -27,3 +27,7 @@ If GitHub reports a conflict, compare both versions and keep the intended conten
 ## 6. Merge the pull request
 
 Once checks and reviews are complete and the branch is mergeable, choose the repository's merge method. Confirm the merge and verify the result on the main branch.
+
+## 7. Clean up
+
+After merging, delete the merged branch if it is no longer needed. Update your local main branch before starting the next change.
