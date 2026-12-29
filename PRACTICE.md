@@ -19,3 +19,7 @@ Compare the branch with main, then open a pull request. Summarize the change, it
 ## 4. Review the changes
 
 Read the Files changed tab and check that the diff matches the plan. Run any relevant checks, address feedback, and avoid committing secrets or unrelated files.
+
+## 5. Resolve conflicts
+
+If GitHub reports a conflict, compare both versions and keep the intended content. Remove conflict markers, review the result, and rerun relevant checks before merging.
