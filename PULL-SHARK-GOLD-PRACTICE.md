@@ -71,3 +71,4 @@ Automated practice pull requests.
 - Practice pull request 68
 - Practice pull request 69
 - Practice pull request 70
+- Practice pull request 71
