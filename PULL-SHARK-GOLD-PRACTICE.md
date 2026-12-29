@@ -22,3 +22,4 @@ Automated practice pull requests.
 - Practice pull request 19
 - Practice pull request 20
 - Practice pull request 21
+- Practice pull request 22
