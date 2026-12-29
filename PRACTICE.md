@@ -10,3 +10,8 @@ Choose one small documentation improvement. Write down why it helps and what a r
 ## 2. Create a branch
 
 Start from the latest main branch and give the new branch a descriptive name. Make one focused change there rather than editing main directly.
+
+
+## 3. Open a pull request
+
+Compare the branch with main, then open a pull request. Summarize the change, its purpose, and how it was checked.
