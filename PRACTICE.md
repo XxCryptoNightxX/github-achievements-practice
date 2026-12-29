@@ -15,3 +15,7 @@ Start from the latest main branch and give the new branch a descriptive name. Ma
 ## 3. Open a pull request
 
 Compare the branch with main, then open a pull request. Summarize the change, its purpose, and how it was checked.
+
+## 4. Review the changes
+
+Read the Files changed tab and check that the diff matches the plan. Run any relevant checks, address feedback, and avoid committing secrets or unrelated files.
