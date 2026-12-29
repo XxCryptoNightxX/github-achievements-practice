@@ -23,3 +23,7 @@ Read the Files changed tab and check that the diff matches the plan. Run any rel
 ## 5. Resolve conflicts
 
 If GitHub reports a conflict, compare both versions and keep the intended content. Remove conflict markers, review the result, and rerun relevant checks before merging.
+
+## 6. Merge the pull request
+
+Once checks and reviews are complete and the branch is mergeable, choose the repository's merge method. Confirm the merge and verify the result on the main branch.
